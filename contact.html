@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系 · TZ资源</title>
+  <meta name="description" content="联系我 — TZ资源">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="brand"><a href="index.html">TZ资源</a></div>
+    <ul>
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">关于</a></li>
+      <li><a href="projects.html">项目</a></li>
+      <li><a href="blog.html">文章</a></li>
+      <li><a href="download.html">下载</a></li>
+      <li><a class="active" href="contact.html">联系</a></li>
+    </ul>
+  </nav>
+
+  <div class="wrap">
+    <section>
+      <h2>联系方式</h2>
+      <div class="links">
+        <a href="mailto:you@example.com">Email: you@example.com</a>
+        <a href="#">GitHub</a>
+        <a href="#">QQ群</a>
+        <a href="#">微信公众号</a>
+        <a href="#">RSS</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>留言板</h2>
+      <div class="card">
+        <form action="https://formspree.io/f/你的表单ID" method="POST">
+          <input type="text" name="name" placeholder="你的名字" required
+                 style="width:100%;padding:10px 14px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);margin-bottom:12px;font-size:14px">
+          <input type="email" name="email" placeholder="邮箱（用于回复）" required
+                 style="width:100%;padding:10px 14px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);margin-bottom:12px;font-size:14px">
+          <textarea name="message" rows="5" placeholder="想说的话" required
+                    style="width:100%;padding:10px 14px;background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);margin-bottom:12px;font-size:14px;resize:vertical"></textarea>
+          <button type="submit"
+                  style="background:var(--accent);color:#0f1115;border:0;border-radius:999px;padding:10px 28px;font-weight:600;font-size:14px;cursor:pointer">发送</button>
+        </form>
+        <p style="margin-top:12px;font-size:13px">说明：表单托管在 Formspree（免费档每月 50 条），
+        无需服务器即可收信。去 Formspree 注册一个免费表单，把链接里的 ID 填进上面 form 的 action 即可。</p>
+      </div>
+    </section>
+
+    <footer>© 2026 TZ资源 · <a href="https://tjkzt.eu.cc">tjkzt.eu.cc</a></footer>
+  </div>
+</body>
+</html>
